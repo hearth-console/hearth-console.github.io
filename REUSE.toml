@@ -41,8 +41,8 @@ SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-3.0 AND CC-BY-4.0"
 [[annotations]]
 path = "img/reader.webp"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "David Revoy (https://www.peppercarrot.com)"]
-SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-4.0"
+SPDX-FileCopyrightText = ["2026 The Hearth Authors", "Winsor McCay (1869-1934)"]
+SPDX-License-Identifier = "GPL-3.0-or-later AND CC-PDM-1.0"
 
 # The name of Hearth over its home screen.
 [[annotations]]
