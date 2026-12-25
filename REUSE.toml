@@ -27,7 +27,7 @@ SPDX-License-Identifier = "CC0-1.0"
 # Captures of the interface, with the art of the games, films and comics they
 # show, credited one by one at the foot of index.html.
 [[annotations]]
-path = ["img/home.webp", "img/home-narrow.webp", "img/share.png", "img/library.webp", "img/import.webp", "img/first-boot.webp", "img/settings.webp"]
+path = ["img/home.webp", "img/home-narrow.webp", "img/library.webp", "img/import.webp", "img/first-boot.webp", "img/settings.webp"]
 precedence = "override"
 SPDX-FileCopyrightText = ["2026 The Hearth Authors", "The authors of the games shown, listed in index.html"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND GPL-3.0-only AND MPL-2.0 AND CC-BY-4.0 AND MIT AND Zlib AND CC0-1.0"
@@ -44,9 +44,9 @@ precedence = "override"
 SPDX-FileCopyrightText = ["2026 The Hearth Authors", "David Revoy (https://www.peppercarrot.com)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-4.0"
 
-# The letter H of Manrope.
+# The name of Hearth over its home screen.
 [[annotations]]
-path = "img/icon.png"
+path = "img/share.png"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 The Hearth Authors", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)"]
-SPDX-License-Identifier = "GPL-3.0-or-later AND OFL-1.1"
+SPDX-FileCopyrightText = ["2026 The Hearth Authors", "The authors of the games shown, listed in index.html", "2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)"]
+SPDX-License-Identifier = "GPL-3.0-or-later AND GPL-3.0-only AND MPL-2.0 AND CC-BY-4.0 AND MIT AND Zlib AND CC0-1.0 AND OFL-1.1"

@@ -55,7 +55,6 @@ header {
   padding-block: 16px;
 }
 header a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-header > a { font-size: 26px; letter-spacing: -0.02em; }
 nav { display: flex; gap: clamp(18px, 2.4vw, 36px); }
 nav a { color: var(--secondary); font-size: 16px; }
 nav a:hover { color: var(--primary); }
