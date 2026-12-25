@@ -115,6 +115,7 @@ main > .hero { padding: clamp(28px, 4.5vw, 84px) 0 0; }
 .apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(24px, 3.333vw, 64px); }
 .apps h3 { font-size: 26px; margin: 24px 0 8px; }
 .apps .buttons { margin-top: 20px; }
+.apps .note { margin-top: 12px; font-size: 15px; color: var(--tertiary); }
 
 .stages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px clamp(20px, 2.4vw, 40px); margin-top: 40px; }
 .stages > div { border-top: 3px solid var(--stroke-strong); padding-top: 18px; }
