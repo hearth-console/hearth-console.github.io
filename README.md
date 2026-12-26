@@ -6,6 +6,6 @@ One page of plain HTML and CSS: no script, no build, and nothing loaded from ano
 
 - The words follow the README of Hearth: when something starts to work there, this page changes too.
 - The look follows [Hearth's design system](https://github.com/hearth-console/hearth/blob/main/docs/design/design-system.md).
-- The captures come from [Hearth](https://github.com/hearth-console/hearth/tree/main/docs/images) and [its apps](https://github.com/hearth-console/hearth-cinema), and are credited at the foot of the page.
+- The captures are of the interface of [Hearth](https://github.com/hearth-console/hearth), as filmed for its trailer, and of [its apps](https://github.com/hearth-console/hearth-cinema). They are credited at the foot of the page.
 
 The code is under the [GPL-3.0-or-later](LICENSE). The typeface, icons and captures keep [their own licences](REUSE.toml).
